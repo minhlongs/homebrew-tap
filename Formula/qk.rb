@@ -1,8 +1,8 @@
 class Qk < Formula
   desc "QuantKit Solo High-Quant CLI & Binh Phap TUI (zero-dependency Node.js ESM)"
   homepage "https://github.com/minhlongs/algo-trader"
-  url "https://github.com/minhlongs/algo-trader/releases/download/qk-v1.2.0/quantkit-v1.2.0.tar.gz"
-  sha256 "9cf844a78151ec1014b41aa8db362c477a816386970baa4a4fa4c3d7f3431827"
+  url "https://github.com/minhlongs/algo-trader/releases/download/qk-v1.3.0/quantkit-v1.3.0.tar.gz"
+  sha256 "cf3636205178dcd7aa881be03ec1363a3e2f12204be4fc0b4e3068bcd41e66a6"
   license "MIT"
 
   depends_on "node"
