@@ -1,23 +1,17 @@
 # QuantKit Homebrew Tap
 
-Official Homebrew tap for **QuantKit (`qk`)** — Solo High-Quant CLI & Binh Phap TUI (zero-dependency Node.js ESM).
+Official Homebrew tap for **QuantKit (`qk`)** — Solo High-Quant CLI & Binh Phap TUI (zero-dependency Node.js ESM, $0 Apple Dev).
 
-## Install (macOS / Linuxbrew)
+## 1-Command Install & Launch
 
+### macOS (Recommended)
 ```bash
-brew install minhlongs/tap/qk
+brew install minhlongs/tap/qk && qk
 ```
 
-## Alternative: curl + SHA-256 Installer (macOS / Linux)
-
+### Universal (macOS / Linux — curl + mandatory SHA-256)
 ```bash
-curl -fsSL https://github.com/minhlongs/algo-trader/releases/download/qk-v1.0.1/install.sh | QUANTKIT_VERSION=1.0.1 sh
+curl -fsSL https://github.com/minhlongs/algo-trader/releases/latest/download/install.sh | sh
 ```
 
-## Quick Start
-
-```bash
-qk auth machine-id
-qk auth activate <license-key>
-qk canvas --mode war-room
-```
+Running `qk` automatically detects your hardware (Apple Silicon RAM / `:8090`), lets you choose **Local Qwen4 Metal (Hugging Face resume)**, **Cloud BYOK (`0600`)**, or **Instant Observer Mode (0 MB)**, handles inline license activation, and opens **War Room Binh Phap TUI**. Re-run `qk setup` anytime.
